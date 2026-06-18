@@ -1,0 +1,46 @@
+/* Brand Essence — Colour system
+   The trio is the law. Black & white world; one element orange.
+   Usage ratio ~70% Paper · ~22% Ink · ~8% Orange.
+   If orange passes ~10% of any screen, pull it back. */
+
+:root {
+  /* ---- The trio (brand colours) ---- */
+  --essence-orange: #D74D28;   /* the one accent: mark, spot-colour, highlights, primary buttons, focus */
+  --ink: #15110F;              /* warm near-black: body text, dark sections, footer */
+  --paper: #FFFFFF;            /* primary background — most of the surface */
+
+  /* ---- Optional functional tint ---- */
+  --signal-orange: #F25C2A;    /* brighter orange ONLY for interactive hover/focus on dark */
+
+  /* ---- Structural neutrals (NOT brand colours) ---- */
+  --hairline: #E4E2DF;         /* 1px dividers, card edges */
+  --caption-grey: #6E6A66;     /* photo credits, eyebrows, fine print */
+
+  /* Photographic grey ramp — for B&W image placeholders / scrims only,
+     never as a fourth brand colour. */
+  --grey-900: #1C1A18;
+  --grey-700: #45413D;
+  --grey-500: #6E6A66;
+  --grey-300: #B7B3AF;
+  --grey-100: #EDEBE8;
+
+  /* ---- Semantic aliases ---- */
+  --surface-page: var(--paper);
+  --surface-ink: var(--ink);
+  --surface-card: var(--paper);
+
+  --text-body: var(--ink);
+  --text-muted: var(--caption-grey);
+  --text-on-ink: var(--paper);
+  --text-on-orange: var(--paper);
+
+  --accent: var(--essence-orange);
+  --accent-hover: var(--signal-orange);
+  --accent-on-ink: var(--signal-orange);   /* prefer the brighter tint over ink */
+
+  --border-hairline: var(--hairline);
+  --focus-ring: var(--essence-orange);
+
+  /* Ink scrim over photography so white headlines stay legible */
+  --scrim-ink: color-mix(in srgb, var(--ink) 64%, transparent);
+}
