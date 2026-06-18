@@ -1,0 +1,28 @@
+<!-- @dsCard group="Brand" viewport="700x200" name="Essence reveal" subtitle="Orange floods the accent on scroll-in (~600ms, once per image)" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--paper); padding: 24px; box-sizing: border-box; }
+  .row { display: flex; gap: 20px; align-items: center; }
+  .frame { width: 130px; height: 130px; flex: none; border-radius: var(--radius-md); position: relative; overflow: hidden; background: repeating-linear-gradient(135deg, #cfcbc7 0 16px, #b7b3af 16px 32px); }
+  .dot { position: absolute; right: 16%; bottom: 18%; width: 38%; height: 34%; border-radius: var(--radius-sm); }
+  .lbl { font-family: var(--font-mono); font-size: 11px; color: var(--caption-grey); letter-spacing: 0.06em; text-align: center; margin-top: 8px; }
+  .stage { display: flex; flex-direction: column; align-items: center; }
+  .arrow { color: var(--caption-grey); font-size: 22px; }
+  .live .dot { animation: flood 2.6s var(--ease-standard) infinite; }
+  @keyframes flood { 0%, 18% { background: var(--grey-500); } 45%, 82% { background: var(--essence-orange); } 100% { background: var(--grey-500); } }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="stage"><div class="frame"><div class="dot" style="background: var(--grey-500);"></div></div><div class="lbl">0 ms — B&W</div></div>
+    <span class="arrow">→</span>
+    <div class="stage"><div class="frame"><div class="dot" style="background: var(--essence-orange);"></div></div><div class="lbl">600 ms — revealed</div></div>
+    <span class="arrow" style="margin-left: 8px;">|</span>
+    <div class="stage live"><div class="frame"><div class="dot"></div></div><div class="lbl">live loop</div></div>
+  </div>
+</body>
+</html>

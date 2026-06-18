@@ -1,0 +1,26 @@
+<!-- @dsCard group="Colors" viewport="700x120" name="Neutrals & functional tint" subtitle="Structural greys + interactive orange — never a fourth brand colour" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--paper); padding: 16px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .chip { flex: 1 1 0; min-width: 96px; border: 1px solid var(--hairline); border-radius: 8px; overflow: hidden; }
+  .cap { height: 56px; }
+  .meta { padding: 8px 10px; }
+  .name { font-size: 12px; font-weight: 600; }
+  .hex { font-family: var(--font-mono); font-size: 11px; color: var(--caption-grey); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="chip"><div class="cap" style="background: var(--signal-orange);"></div><div class="meta"><div class="name">Signal Orange</div><div class="hex">#F25C2A</div></div></div>
+    <div class="chip"><div class="cap" style="background: var(--hairline);"></div><div class="meta"><div class="name">Hairline</div><div class="hex">#E4E2DF</div></div></div>
+    <div class="chip"><div class="cap" style="background: var(--caption-grey);"></div><div class="meta"><div class="name">Caption Grey</div><div class="hex">#6E6A66</div></div></div>
+    <div class="chip"><div class="cap" style="background: var(--grey-300);"></div><div class="meta"><div class="name">Grey 300</div><div class="hex">#B7B3AF</div></div></div>
+    <div class="chip"><div class="cap" style="background: var(--grey-100);"></div><div class="meta"><div class="name">Grey 100</div><div class="hex">#EDEBE8</div></div></div>
+  </div>
+</body>
+</html>

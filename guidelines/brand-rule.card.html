@@ -1,0 +1,26 @@
+<!-- @dsCard group="Brand" viewport="700x200" name="The rule" subtitle="Black & white world → Brand Essence makes one element orange" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--paper); padding: 24px; box-sizing: border-box; color: var(--ink); }
+  .wrap { display: flex; gap: 22px; align-items: center; }
+  .quote { font-family: var(--font-display); font-weight: 700; font-size: 30px; line-height: 1.08; letter-spacing: -0.02em; max-width: 16ch; }
+  .quote em { color: var(--essence-orange); font-style: normal; }
+  .frame { width: 150px; height: 150px; flex: none; border-radius: var(--radius-md); position: relative; overflow: hidden; background: repeating-linear-gradient(135deg, #cfcbc7 0 16px, #b7b3af 16px 32px); }
+  .dot { position: absolute; right: 16%; bottom: 18%; width: 38%; height: 34%; background: var(--essence-orange); border-radius: var(--radius-sm); }
+  .note { font-family: var(--font-mono); font-size: 11px; color: var(--caption-grey); letter-spacing: 0.06em; margin-top: 12px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div>
+      <div class="quote">The world is black and white. Brand Essence makes you <em>orange</em>.</div>
+      <div class="note">ONE ACCENT PER IMAGE · ORANGE ≤ ~8–10% OF SCREEN</div>
+    </div>
+    <div class="frame"><div class="dot"></div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Usage ratio & pairings" subtitle="~70% Paper · ~22% Ink · ~8% Orange" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--paper); padding: 16px; box-sizing: border-box; }
+  .bar { display: flex; height: 40px; border-radius: 8px; overflow: hidden; font-size: 11px; font-weight: 600; color: var(--paper); }
+  .bar span { display: flex; align-items: center; justify-content: center; }
+  .pairs { display: flex; gap: 10px; margin-top: 14px; }
+  .pair { flex: 1; border-radius: 8px; padding: 12px 14px; font-size: 13px; border: 1px solid var(--hairline); }
+  .pair b { font-weight: 700; }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <span style="background: var(--paper); color: var(--ink); flex: 70; border: 1px solid var(--hairline);">70% Paper</span>
+    <span style="background: var(--ink); flex: 22;">22% Ink</span>
+    <span style="background: var(--essence-orange); flex: 8;">8%</span>
+  </div>
+  <div class="pairs">
+    <div class="pair" style="background: var(--paper); color: var(--ink);">Ink on Paper — body <b style="color: var(--essence-orange);">orange</b> for emphasis</div>
+    <div class="pair" style="background: var(--ink); color: var(--paper); border-color: var(--ink);">Paper on Ink — <b style="color: var(--signal-orange);">Signal Orange</b> accents</div>
+    <div class="pair" style="background: var(--essence-orange); color: var(--paper); border-color: var(--essence-orange);">Paper on Orange — primary buttons</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+/* Website UI kit — layout scaffolding only.
+   All colour/type/spacing comes from the design-system tokens (../../styles.css). */
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text-body);
+  background: var(--paper);
+  font-size: var(--text-body-md);
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+.section { padding-block: var(--section-gap); }
+
+.display-xl {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-display-xl);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  margin: 0;
+  text-wrap: balance;
+}
+.display-l {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-display-l);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-display);
+  margin: 0;
+}
+.lead { font-size: var(--text-body-lg); color: var(--text-muted); text-wrap: pretty; }
+.accent { color: var(--essence-orange); }
+
+/* keyboard focus — orange ring */
+a:focus-visible, button:focus-visible { outline: none; box-shadow: var(--focus-shadow); border-radius: var(--radius-pill); }

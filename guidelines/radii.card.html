@@ -1,0 +1,25 @@
+<!-- @dsCard group="Spacing" viewport="700x150" name="Radii" subtitle="From the logo circle + rounded pill controls" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--paper); padding: 20px 24px; box-sizing: border-box; }
+  .row { display: flex; gap: 22px; align-items: flex-end; }
+  .item { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .shape { width: 72px; height: 56px; background: var(--grey-100); border: 1px solid var(--hairline); }
+  .lbl { font-family: var(--font-mono); font-size: 10px; color: var(--caption-grey); }
+  .pill { width: 96px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="item"><div class="shape" style="border-radius: var(--radius-sm);"></div><div class="lbl">sm · 6px</div></div>
+    <div class="item"><div class="shape" style="border-radius: var(--radius-md);"></div><div class="lbl">md · 10px</div></div>
+    <div class="item"><div class="shape" style="border-radius: var(--radius-lg);"></div><div class="lbl">lg · 16px</div></div>
+    <div class="item"><div class="shape pill" style="border-radius: var(--radius-pill);"></div><div class="lbl">pill · 999</div></div>
+    <div class="item"><div class="shape" style="width: 56px; border-radius: var(--radius-circle);"></div><div class="lbl">circle</div></div>
+  </div>
+</body>
+</html>
