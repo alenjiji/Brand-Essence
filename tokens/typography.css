@@ -1,21 +1,21 @@
 /* Brand Essence — Typography
-   Display = wide grotesk that physically "stands out".
-   Body = neutral grotesk that lets display + photos lead.
-   Mono = gallery/exhibition-plate captions and eyebrows.
-   The rounded logo stays a LOGOTYPE only — never a headline font. */
+   Display = an elegant editorial serif (Fraunces) — refined, high-craft.
+   Body = a clean neutral grotesk (Inter) that lets the serif + photos lead.
+   Mono = gallery/exhibition-plate captions and eyebrows. */
 
 :root {
   /* ---- Families ---- */
-  --font-display: "Clash Display", "Archivo", "Arial Narrow", sans-serif;
-  --font-body: "Hanken Grotesk", "Inter", system-ui, sans-serif;
+  --font-display: "Fraunces", "Georgia", "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
   --font-mono: "Space Mono", "IBM Plex Mono", ui-monospace, monospace;
-  --font-logo: "Quicksand", "Varela Round", system-ui, sans-serif; /* rounded geometric — LOGOTYPE ONLY, never a headline */
+  --font-logo: var(--font-display); /* the wordmark is an image asset; kept for parity */
 
   /* ---- Weights ---- */
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-semibold: 600;
   --weight-bold: 700;
+  --weight-display: 500; /* elegant serif headlines read best ~medium, not bold */
 
   /* ---- Type scale (desktop, fluid where it counts; 16px base) ---- */
   --text-display-xl: clamp(3rem, 6vw, 6rem);   /* hero statement */
@@ -27,13 +27,13 @@
   --text-caption: 0.8125rem;                     /* mono labels, credits */
 
   /* ---- Line heights ---- */
-  --leading-tight: 1.02;     /* display */
-  --leading-snug: 1.15;      /* headings */
+  --leading-tight: 1.08;     /* serif display sits a touch more open */
+  --leading-snug: 1.18;      /* headings */
   --leading-normal: 1.55;    /* body */
   --leading-caption: 1.4;
 
   /* ---- Tracking ---- */
-  --tracking-display: -0.02em;   /* tighten wide display a touch */
+  --tracking-display: -0.01em;   /* serif display: barely tightened */
   --tracking-normal: 0em;
   --tracking-eyebrow: 0.08em;    /* +8% on mono labels/credits */
 }
