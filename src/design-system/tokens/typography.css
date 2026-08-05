@@ -1,0 +1,39 @@
+/* Brand Essence — Typography
+   Display = wide grotesk that physically "stands out".
+   Body = neutral grotesk that lets display + photos lead.
+   Mono = gallery/exhibition-plate captions and eyebrows.
+   The rounded logo stays a LOGOTYPE only — never a headline font. */
+
+:root {
+  /* ---- Families ---- */
+  --font-display: "Clash Display", "Archivo", "Arial Narrow", sans-serif;
+  --font-body: "Hanken Grotesk", "Inter", system-ui, sans-serif;
+  --font-mono: "Space Mono", "IBM Plex Mono", ui-monospace, monospace;
+  --font-logo: "Quicksand", "Varela Round", system-ui, sans-serif; /* rounded geometric — LOGOTYPE ONLY, never a headline */
+
+  /* ---- Weights ---- */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ---- Type scale (desktop, fluid where it counts; 16px base) ---- */
+  --text-display-xl: clamp(3rem, 6vw, 6rem);   /* hero statement */
+  --text-display-l: clamp(2.25rem, 3.6vw, 3rem); /* section openers, names */
+  --text-heading: 1.5rem;                        /* sub-heads */
+  --text-body-lg: 1.25rem;
+  --text-body-md: 1.125rem;                      /* default paragraph */
+  --text-body-sm: 1rem;
+  --text-caption: 0.8125rem;                     /* mono labels, credits */
+
+  /* ---- Line heights ---- */
+  --leading-tight: 1.02;     /* display */
+  --leading-snug: 1.15;      /* headings */
+  --leading-normal: 1.55;    /* body */
+  --leading-caption: 1.4;
+
+  /* ---- Tracking ---- */
+  --tracking-display: -0.02em;   /* tighten wide display a touch */
+  --tracking-normal: 0em;
+  --tracking-eyebrow: 0.08em;    /* +8% on mono labels/credits */
+}

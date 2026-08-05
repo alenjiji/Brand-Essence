@@ -1,0 +1,153 @@
+/* Brand Essence — global scaffolding.
+   Layout, type utilities, and responsive rules ONLY. Every colour, font, space,
+   shadow, and easing comes from the design-system tokens. No hard-coded hex. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Fixed-nav height. Tracks the (larger) logo + breathing room, and scales
+     down on small screens. Referenced by the nav, the hero top-padding, and the
+     scroll-offset so they never drift apart. */
+  --nav-h: clamp(84px, calc(7vw + 26px), 124px);
+  /* Logo height inside the nav — ~2.5× the old size on desktop. */
+  --nav-logo-h: clamp(60px, 7vw, 100px);
+  /* Nav side padding: hug the edges, no centered-container gutter. */
+  --nav-pad-x: clamp(1.25rem, 3vw, 3.5rem);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text-body);
+  background: var(--paper);
+  font-size: var(--text-body-md);
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Paper texture — a barely-there 5% grain over the Paper background.
+   Fixed behind the content; the flat-Ink Founder/footer paint over it, so the
+   grain reads only on the Paper surfaces (~70% of the page), as intended. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("/bg-paper/white-paper-texture.webp");
+  background-size: 720px auto;
+  background-repeat: repeat;
+  opacity: 0.05;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--essence-orange);
+  color: var(--paper);
+}
+
+/* ---- Layout ---- */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+  width: 100%;
+}
+
+.section {
+  padding-block: var(--section-gap);
+}
+
+/* ---- Type utilities ---- */
+.display-xl {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-display-xl);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  margin: 0;
+  text-wrap: balance;
+}
+
+.display-l {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-display-l);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-display);
+  margin: 0;
+  text-wrap: balance;
+}
+
+.lead {
+  font-size: var(--text-body-lg);
+  color: var(--text-muted);
+  text-wrap: pretty;
+  margin: 0;
+}
+
+.accent {
+  color: var(--essence-orange);
+}
+
+/* keyboard focus — orange ring on every interactive element */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-shadow);
+  border-radius: var(--radius-md);
+}
+
+/* ---- Responsive: stack the editorial grids on small screens ---- */
+@media (max-width: 860px) {
+  /* Hero, Collaboration blocks, and Founder all collapse to a single column;
+     images sit above their text (mobile-first stacking per the brand doc). */
+  .be-grid {
+    grid-template-columns: 1fr !important;
+    gap: var(--space-8) !important;
+  }
+  .be-grid--image-first > .be-grid__media {
+    order: -1;
+  }
+}
+
+/* Centre nav links collapse below tablet; logo + CTA remain. */
+@media (max-width: 720px) {
+  .be-nav-links {
+    display: none !important;
+  }
+  .be-footer-row {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+}
